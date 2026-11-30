@@ -2,6 +2,8 @@
 group-id: "io.quarkiverse.kerberos"
 artifact-id: "quarkus-kerberos"
 versions:
+- "3.0.0"
+- "2.5.0"
 - "2.4.0"
 - "2.3.0"
 - "2.2.0"

@@ -2,7 +2,8 @@
 group-id: "io.quarkiverse.jdbi"
 artifact-id: "quarkus-jdbi"
 versions:
-- "1.10.1"
+- "2.0.1"
+- "1.10.2"
 - "1.9.0"
 - "1.8.1"
 - "1.7.5"

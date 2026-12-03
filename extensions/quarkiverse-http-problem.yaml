@@ -2,6 +2,7 @@
 group-id: "io.quarkiverse.httpproblem"
 artifact-id: "quarkus-http-problem"
 versions:
+- "4.0.0"
 - "3.38.2"
 - "3.33.2"
 exclude-versions: []

@@ -1,2 +1,4 @@
 group-id: io.github.pedropietro
 artifact-id: quarkus-ipfs
+versions:
+- "1.0.1"

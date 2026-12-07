@@ -2,5 +2,7 @@
 group-id: "io.quarkiverse.bucket4j"
 artifact-id: "quarkus-bucket4j"
 versions:
+- "4.0.0"
+- "1.1.0"
 - "1.0.7"
 exclude-versions: []

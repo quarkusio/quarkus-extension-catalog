@@ -2,5 +2,6 @@
 group-id: "io.quarkiverse.flags"
 artifact-id: "quarkus-flags"
 versions:
+- "2.0.1"
 - "1.0.1"
 exclude-versions: []

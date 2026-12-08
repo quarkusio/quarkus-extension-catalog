@@ -2,5 +2,5 @@
 group-id: "io.quarkiverse.endive"
 artifact-id: "quarkus-endive"
 versions:
+exclude-versions:
 - "0.0.1"
-exclude-versions: []

@@ -4,7 +4,7 @@ artifact-id: "quarkus-bom-quarkus-platform-descriptor"
 classifier-as-version: true
 platform-key: "io.quarkus.platform"
 versions:
-- "4.0.1"
+- "4.0.2"
 - "3.40.2"
 - "3.40.1.2"
 - "3.38.3"

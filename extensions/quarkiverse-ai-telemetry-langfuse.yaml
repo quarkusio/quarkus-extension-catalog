@@ -2,5 +2,5 @@
 group-id: "io.quarkiverse.aitelemetry"
 artifact-id: "quarkus-ai-telemetry-langfuse"
 versions:
-- "0.11.0"
+- "0.11.1"
 exclude-versions: []

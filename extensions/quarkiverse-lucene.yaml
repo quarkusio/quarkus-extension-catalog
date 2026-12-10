@@ -2,6 +2,7 @@
 group-id: "io.quarkiverse.lucene"
 artifact-id: "quarkus-lucene"
 versions:
+- "3.0.0"
 - "2.3.0"
 - "2.2.0"
 - "2.1.0"

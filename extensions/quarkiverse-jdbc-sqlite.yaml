@@ -2,6 +2,7 @@
 group-id: "io.quarkiverse.jdbc"
 artifact-id: "quarkus-jdbc-sqlite"
 versions:
+- "4.0.0"
 - "3.0.11"
 - "1.0.3"
 exclude-versions: []

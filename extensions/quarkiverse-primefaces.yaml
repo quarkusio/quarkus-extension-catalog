@@ -2,8 +2,8 @@
 group-id: "io.quarkiverse.primefaces"
 artifact-id: "quarkus-primefaces"
 versions:
-- "4.17.0-M1"
-- "4.16.4"
+- "4.17.0-M2"
+- "4.16.5"
 - "4.15.17"
 - "3.15.10"
 - "3.15.0.1-RC2"

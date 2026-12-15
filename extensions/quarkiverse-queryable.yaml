@@ -2,5 +2,9 @@
 group-id: "io.quarkiverse.queryable"
 artifact-id: "quarkus-queryable"
 versions:
-- "4.0.4"
+- "4.0.7"
+- "3.19"
+- "3.18"
+- "3.17"
+- "3.16"
 exclude-versions: []

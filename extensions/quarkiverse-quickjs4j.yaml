@@ -2,5 +2,6 @@
 group-id: "io.quarkiverse.quickjs4j"
 artifact-id: "quarkus-quickjs4j"
 versions:
+- "0.1.0"
 - "0.0.3"
 exclude-versions: []

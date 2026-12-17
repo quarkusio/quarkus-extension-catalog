@@ -155,12 +155,30 @@ jobs:
                 --jq '[.[] | select(.parents | length >= 2) | .author.login // empty] | unique | .[] | select(. != null and (contains("[bot]") | not) and . != "web-flow")' \
                 2>/dev/null || echo "")
 
+              # Repos that squash- or rebase-merge have no merge commits, so fall back
+              # to whoever merged the most recent PRs. The PR list endpoint does not
+              # populate merged_by, so each PR has to be fetched individually.
+              if [[ -z "$maintainers" ]]; then
+                recent_prs=$(gh_api_with_retry "repos/quarkiverse/${repo_name}/pulls?state=closed&sort=updated&direction=desc&per_page=30" \
+                  --jq '[.[] | select(.merged_at != null) | .number] | .[0:10] | .[]' \
+                  2>/dev/null || echo "")
+                for pr_number in $recent_prs; do
+                  merger=$(gh_api_with_retry "repos/quarkiverse/${repo_name}/pulls/${pr_number}" \
+                    --jq '.merged_by.login // empty' 2>/dev/null || echo "")
+                  if [[ -n "$merger" && "$merger" != *"[bot]"* && "$merger" != "web-flow" ]]; then
+                    maintainers+="${merger}"$'\n'
+                  fi
+                done
+                # Unique, preserving most-recent-first order
+                maintainers=$(echo "$maintainers" | awk 'NF && !seen[$0]++')
+              fi
+
               if [[ -n "$maintainers" ]]; then
                 # Limit to top 5 most recent unique maintainers to keep mentions reasonable
                 maintainer_mentions=$(echo "$maintainers" | head -5 | awk '{printf "@%s ", $1}' | sed 's/ $//')
-                echo "::notice::Found maintainers from merge commits: ${maintainer_mentions}"
+                echo "::notice::Found maintainers from merge commits or merged PRs: ${maintainer_mentions}"
               else
-                echo "::warning::Could not identify maintainers from merge commits for ${repo_name}"
+                echo "::warning::Could not identify maintainers from merge commits or merged PRs for ${repo_name}"
               fi
 
               new_files=()

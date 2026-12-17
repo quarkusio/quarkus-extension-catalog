@@ -2,5 +2,8 @@
 group-id: "io.quarkiverse.jberet"
 artifact-id: "quarkus-jberet-components"
 versions:
+- "3.0.0"
 - "2.11.0"
+- "2.10.0"
+- "2.9.1"
 exclude-versions: []

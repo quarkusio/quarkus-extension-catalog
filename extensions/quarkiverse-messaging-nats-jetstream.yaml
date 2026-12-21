@@ -2,8 +2,8 @@
 group-id: "io.quarkiverse.reactivemessaging.nats-jetstream"
 artifact-id: "quarkus-messaging-nats-jetstream"
 versions:
-- "4.0.2"
-- "3.40.17"
+- "4.0.3"
+- "3.40.18"
 - "3.39.7"
 - "3.38.0"
 - "3.37.0"

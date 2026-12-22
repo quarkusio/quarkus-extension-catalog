@@ -2,7 +2,7 @@
 group-id: "com.vaadin"
 artifact-id: "vaadin-quarkus-extension"
 versions:
-- "25.4.0"
+- "25.4.1"
 - "25.3.11"
 - "25.2.14"
 - "25.1.13"

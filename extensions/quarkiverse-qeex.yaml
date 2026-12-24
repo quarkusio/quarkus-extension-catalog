@@ -1,0 +1,7 @@
+---
+group-id: "io.quarkiverse.qeex"
+artifact-id: "quarkus-qeex"
+versions:
+  - "1.2.0":
+      compatible-with-quarkus-core:
+        - "3.40.2.1"

@@ -2,5 +2,7 @@
 group-id: "io.quarkiverse.discord4j"
 artifact-id: "quarkus-discord4j-commands"
 versions:
+- "0.2.0"
+- "0.1.0"
 - "0.0.2"
 exclude-versions: []

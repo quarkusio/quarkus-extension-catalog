@@ -1,0 +1,6 @@
+---
+group-id: "io.quarkiverse.mutationtesting"
+artifact-id: "quarkus-mutation-testing"
+versions:
+- "0.1.0"
+exclude-versions: []

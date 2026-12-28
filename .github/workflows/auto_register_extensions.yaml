@@ -18,6 +18,7 @@ defaults:
 
 jobs:
   auto-register:
+    if: github.repository == 'quarkusio/quarkus-extension-catalog'
     runs-on: ubuntu-latest
 
     steps:

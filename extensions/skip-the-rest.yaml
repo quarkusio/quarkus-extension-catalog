@@ -1,0 +1,8 @@
+---
+group-id: "com.skiptherest"
+artifact-id: "quarkus-skip-the-rest"
+versions:
+- "1.0.0":
+    compatible-with-quarkus-core:
+    - "4.0.2"
+exclude-versions: []
